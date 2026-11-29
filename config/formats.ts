@@ -1583,7 +1583,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 			'Tentacool', 'Sandygast', 'Finneon', 'Cubchoo', 'Larvesta', 'Skrelp', 'Jigglypuff', 'Golett', 'Togepi', 'Dreepy', 'Stunky', 'Gible', 'Varoom', 'Geodude-Alola', 'Sandile', 'Gimmighoul-Base', 'Dolliv', 'Litten', 'Magnemite', 'Croagunk', 'Skiploom', 'Pancham', 'Pineco', 'Natu', 'Corvisquire', 'Heatproof', 'Deino', 'Litleo', 'Marill', 'Munna', 'Shieldon', 'Phanpy', 'Goomy', 'Mime Jr.',
 		],
 		restricted: [
-			'Delcatty', 'Luvdisc', 'Parasect', 'Delibird', 'Medicham',
+			'Delcatty', 'Luvdisc', 'Parasect', 'Delibird', 'Medicham-Base',
 		],
 	},
 	{

@@ -768,7 +768,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		mod: 'gen9',
 		ruleset: ['Standard 35 Pokes'],
 		unbanlist: [
-			'Grafaiai-Base', 'Galvantula', 'Meganium_base', 'Parasect', 'Beartic', 'Chatot', 'Musharna', 'Mudsdale', 'Roserade', 'Quagsire', 'Plusle', 'Copperajah', 'Sawsbuck-Base', 'Grapploct', 'Weezing-Base', 'Seviper', 'Greedent', 'Vileplume', 'Crustle', 'Ambipom', 'Tsareena', 'Regice', 'Dudunsparce-Base', 'Braviary-Base', 'Accelgor', 'Lilligant-Base', 'Froslass-Base', 'Victreebel-Base', 'Politoed', 'Throh', 'Chimecho-Base', 'Perrserker', 'Mothim', 'Jellicent-Base', 'Jumpluff'
+			'Grafaiai-Base', 'Galvantula', 'Meganium-Base', 'Parasect', 'Beartic', 'Chatot', 'Musharna', 'Mudsdale', 'Roserade', 'Quagsire', 'Plusle', 'Copperajah', 'Sawsbuck-Base', 'Grapploct', 'Weezing-Base', 'Seviper', 'Greedent', 'Vileplume', 'Crustle', 'Ambipom', 'Tsareena', 'Regice', 'Dudunsparce-Base', 'Braviary-Base', 'Accelgor', 'Lilligant-Base', 'Froslass-Base', 'Victreebel-Base', 'Politoed', 'Throh', 'Chimecho-Base', 'Perrserker', 'Mothim', 'Jellicent-Base', 'Jumpluff'
 		],
 	},
 	{

@@ -764,6 +764,14 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		column: 2,
 	},
 	{
+		name: "[Gen 9] ND 35 Pokes [Dec 2026]",
+		mod: 'gen9',
+		ruleset: ['Standard 35 Pokes'],
+		unbanlist: [
+			'Grafaiai-Base', 'Galvantula', 'Meganium', 'Parasect', 'Beartic', 'Chatot', 'Musharna', 'Mudsdale', 'Roserade', 'Quagsire', 'Plusle', 'Copperajah', 'Sawsbuck-Base', 'Grapploct', 'Weezing-Base', 'Seviper', 'Greedent', 'Vileplume', 'Crustle', 'Ambipom', 'Tsareena', 'Regice', 'Dudunsparce-Base', 'Braviary-Base', 'Accelgor', 'Lilligant-Base', 'Froslass', 'Victreebel', 'Politoed', 'Throh', 'Chimecho', 'Perrserker', 'Mothim', 'Jellicent-Base', 'Jumpluff'
+		],
+	},
+	{
 		name: "[Gen 9] ND 35 Pokes [Nov 2026]",
 		mod: 'gen9',
 		ruleset: ['Standard 35 Pokes'],

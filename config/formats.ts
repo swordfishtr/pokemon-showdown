@@ -1244,7 +1244,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		],
 		unbanlist: [
 			'Scizorite', 'Venusaurite', 'Cameruptite', 
-			'Hidden Power', 'Tapu Bulu', 'Latias-Base', 'Scizor-Mega', 'Venusaur-Mega', 'Hatterene', 'Starmie-Base', 'Iron Treads', 'Cyclizar', 'Skarmory-Base', 'Moltres-Base', 'Camerupt-Mega', 'Magnezone', 'Nidoqueen', 'Hippowdon', 'Clodsire', 'Sylveon', 'Vaporeon', 'Swampert-Base', 'Celebi', 'Empoleon', 'Dragalge-Base', 'Chesnaught-Base', 'Thundurus-Base', 'Reuniclus', 'Slowbro-Base', 'Keldeo', 'Tinkaton', 'Dracozolt', 'Mienshao', 'Sinistcha-Base', 'Metagross-Base', 'Mimikyu-Base', 'Jellicent', 'Mamoswine', 'Ferrothorn', 'Rotom-Heat', 'Rhyperior', 'Porygon2', 'Bisharp', 'Overqwil', 'Ogerpon-Base',
+			'Hidden Power', 'Tentacruel', 'Tapu Bulu', 'Latias-Base', 'Scizor-Mega', 'Venusaur-Mega', 'Hatterene', 'Starmie-Base', 'Iron Treads', 'Cyclizar', 'Skarmory-Base', 'Moltres-Base', 'Camerupt-Mega', 'Magnezone', 'Nidoqueen', 'Hippowdon', 'Clodsire', 'Sylveon', 'Vaporeon', 'Swampert-Base', 'Celebi', 'Empoleon', 'Dragalge-Base', 'Chesnaught-Base', 'Thundurus-Base', 'Reuniclus', 'Slowbro-Base', 'Keldeo', 'Tinkaton', 'Dracozolt', 'Mienshao', 'Sinistcha-Base', 'Metagross-Base', 'Mimikyu-Base', 'Jellicent', 'Mamoswine', 'Ferrothorn', 'Rotom-Heat', 'Rhyperior', 'Porygon2', 'Bisharp', 'Overqwil', 'Ogerpon-Base',
 		],
 		restricted: [
 			'Tapu Koko', 'Scizor', 'Scizor-Mega', 'Cinderace', 'Tapu Fini', 'Tyranitar-Base', 'Venusaur', 'Venusaur-Mega', 'Weavile', 'Terapagos-Base', 'Terapagos-Terastal',
